@@ -1,0 +1,27 @@
+MI BARISTA  /  Español (México)  /  Uso personal
+La guía web es independiente. No tienes que publicarla para usar esta skill.
+Necesitas una cuenta de Amazon Developer vinculada al mismo correo que el Echo y acceso a AWS. Revisa los precios de Lambda y CloudWatch antes de crear recursos.
+
+1. En https://developer.amazon.com/alexa/console/ask crea una skill con nombre Mi Barista, idioma Spanish (MX), modelo Custom, alojamiento propio (Provision your own) y plantilla Start from Scratch. En Build > Interfaces activa Alexa Presentation Language (APL) y guarda.
+2. En Interaction Model > JSON Editor sustituye el contenido por el de modelo-es-MX.json. Guarda y pulsa Build Model. En Endpoint elige AWS Lambda ARN y copia el Skill ID.
+3. En https://us-east-1.console.aws.amazon.com/lambda/home?region=us-east-1 crea una función desde cero llamada MiBarista con Node.js 22.x o 24.x, rol básico de ejecución y sin URL pública. En Code > Upload from > .zip file sube SOLO lambda.zip, que generaste siguiendo el README. Comprueba que el controlador sea index.handler. Guarda los cambios.
+4. Agrega a la función el desencadenador Alexa Skills Kit. Activa la verificación por Skill ID y pega el ID del paso 2. Copia el ARN de la función. En Endpoint de la skill pégalo en Default Region y, si se especifica por separado, North America. Guarda.
+5. En Test cambia a Development y selecciona Español (México). Prueba primero en el simulador. En el Echo, usa el mismo correo de Amazon y el idioma español de México. Di “Alexa, abre mi barista”. Una vez dentro, prueba:
+   • Cómo preparo Bianco Doppio
+   • Recomiéndame un café frío
+   • Quiero un café intenso con leche
+   • Muéstrame los descafeinados
+   • Siguiente / anterior / repite / salir
+La prueba personal no requiere enviar la skill a la tienda. Para dejar de usarla, desactiva las pruebas y elimina la función y sus registros de AWS si ya no los necesitas.
+
+CRITERIOS
+Intenso corresponde a 8 o más y suave a 1–5. Se omiten intensidades sin dato en ambos filtros. Frío incluye bebidas con y sin leche. Las recetas son sugerencias propias. Las cantidades de leche se miden antes de espumar. La búsqueda por nombre recorre después el catálogo completo. Las fotografías se cargan desde Nespresso y pueden dejar de verse si cambia la URL. La voz funciona sin las imágenes. El código no guarda preferencias entre sesiones.
+
+ARCHIVOS
+lambda.zip es el código desplegable. La carpeta lambda contiene el mismo código editable y el catálogo. Para comprobar la lógica con Node.js ejecuta node test.js desde esta carpeta. Si modificas el código, vuelve a comprimir index.js y cafes.json directamente en la raíz de lambda.zip antes de subirlo.
+Las pruebas locales no validan reconocimiento de voz, modelo de Amazon ni presentación en hardware.
+
+Documentación
+https://developer.amazon.com/en-GB/docs/alexa/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html
+https://developer.amazon.com/en-US/docs/alexa/test/test-your-skill-overview.html
+https://www.nespresso.com/mx/es/order/capsules/vertuo
