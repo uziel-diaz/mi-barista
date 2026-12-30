@@ -1,27 +1,28 @@
-# Mi Barista ☕
+# Mi Barista
 
-Guía interactiva de 44 cápsulas Vertuo del catálogo mexicano de diciembre de 2026 y skill de Alexa en español de México. Elige un café por aroma, intensidad o tamaño y consulta cuánta leche agregar, en mililitros y onzas líquidas.
+Explore 44 Vertuo capsules from the December 2026 Mexican catalog. Compare flavor, aroma, roast and cup size, then choose a serving suggestion with milk measurements in US fluid ounces and milliliters.
 
-## Guía web
+## Web guide
 
-Abre [index.html](index.html) en un navegador. Puedes buscar «cacao», filtrar por «Leche fría» e imprimir las recetas seleccionadas. Las fotos se cargan desde Nespresso y requieren internet. Para alojar la guía, publica el archivo en un servidor estático o activa GitHub Pages desde la raíz de la rama main.
+Open [index.html](index.html) in a browser. The first visit opens in English. Choose **Español** in the language menu to switch to Spanish. The browser remembers your choice when local storage is available. Searches match both languages and switching languages keeps the current filters.
 
-## Alexa y Echo Show
+The page works as a standalone file. Photos need internet access and product links open Nespresso Mexico in Spanish. To host the guide, deploy index.html to a static host or serve the root of the main branch with GitHub Pages.
 
-La skill funciona de forma independiente de la web. Usa AWS Lambda y muestra controles táctiles en equipos compatibles con APL. Para probar la lógica y preparar el archivo de despliegue, ejecuta desde la raíz con Node.js y zip instalados:
+## Alexa
+
+The [Alexa skill](alexa/README.md) supports US English and Mexican Spanish. It runs independently of the website and uses the request locale. Echo Show devices with APL support also display touch controls.
+
+## Development
+
+Use Node.js 22 or later. Edit the shared [catalog](alexa/lambda/catalog.json) and [web template](web/template.html), then run these commands from the repository root.
 
 ```sh
-cd alexa
-node test.js
-zip -j lambda.zip lambda/index.js lambda/cafes.json
+node build.js
+node alexa/test.js
 ```
 
-Sigue las [instrucciones de configuración](alexa/LEEME.txt). Prueba «Alexa, abre mi barista» y luego «Cómo preparo Bianco Doppio» o «Recomiéndame un café frío». Las pruebas locales cubren las recetas y filtros. Falta validar la voz y pantalla en el dispositivo.
+Commit the rebuilt index.html with the source changes. When adding a capsule, update both Alexa models and provide both translations. Include a product link with data corrections. Please follow our [code of conduct](CODE_OF_CONDUCT.md).
 
-## Colaborar
+## Credits
 
-Para corregir un dato, enlaza la ficha del café y actualiza tanto la guía como el [catálogo de Alexa](alexa/lambda/cafes.json). Ejecuta las pruebas antes de proponer cambios. Consulta el [código de conducta](CODE_OF_CONDUCT.md).
-
-## Créditos
-
-Proyecto independiente sin afiliación con Nespresso, Starbucks ni Amazon. Las recetas son sugerencias del proyecto. Los datos proceden del [catálogo de Nespresso México](https://www.nespresso.com/mx/es/order/capsules/vertuo). La [licencia MIT](LICENSE) cubre el código original. Las marcas y fotografías pertenecen a sus respectivos titulares. El código de conducta adapta Contributor Covenant 2.1.
+This independent project is unaffiliated with Nespresso, Starbucks and Amazon. Serving suggestions are original to this project. Product information comes from [Nespresso Mexico](https://www.nespresso.com/mx/es/order/capsules/vertuo). The [MIT license](LICENSE) covers the original code. Trademarks and photos belong to their respective owners. The code of conduct is adapted from Contributor Covenant 2.1.

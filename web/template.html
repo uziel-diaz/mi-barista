@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Vertuo · Coffee guide</title>
+  <style>
+    body {
+      margin: 3vw auto;
+      width: 94%;
+      max-width: 1450px;
+      background: #faf7f0;
+      color: #35261d;
+      font: 15px/1.4 system-ui;
+    }
+    h1 {
+      font: normal clamp(34px, 5vw, 62px) Georgia;
+      margin: 10px 0;
+    }
+    strong,
+    small {
+      color: #93522f;
+      letter-spacing: 1px;
+    }
+    p {
+      max-width: 1000px;
+    }
+    input,
+    select,
+    button {
+      padding: 12px;
+      border: 1px solid #cebfae;
+      background: white;
+      color: inherit;
+      border-radius: 7px;
+      font: inherit;
+      margin: 4px 0;
+    }
+    button {
+      cursor: pointer;
+    }
+    output {
+      padding: 10px;
+      font-weight: bold;
+    }
+    section {
+      overflow: auto;
+      max-height: 73vh;
+      margin-top: 16px;
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-spacing: 0;
+      background: white;
+      min-width: 1170px;
+    }
+    th,
+    td {
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid #e8dfd2;
+    }
+    th {
+      background: #253e36;
+      color: white;
+      position: sticky;
+      top: 0;
+      font-weight: 500;
+    }
+    td:nth-child(2) {
+      width: 15%;
+    }
+    td:nth-child(6) {
+      white-space: nowrap;
+    }
+    td:last-child {
+      width: 21%;
+      background: #f7f1e6;
+    }
+    tr:hover {
+      background: #faf3e5;
+    }
+    img {
+      width: 74px;
+      height: 68px;
+      object-fit: contain;
+      display: block;
+    }
+    a {
+      color: #24483b;
+      text-underline-offset: 3px;
+    }
+    td a {
+      font: bold 18px Georgia;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    small {
+      display: block;
+    }
+    div {
+      height: 5px;
+      background: #ae6236;
+      border-radius: 4px;
+      margin-top: 5px;
+    }
+    @page {
+      size: A4 landscape;
+      margin: 10mm;
+    }
+    @media print {
+      body {
+        width: 100%;
+        margin: 0;
+        font-size: 10px;
+      }
+      nav {
+        display: none;
+      }
+      section {
+        overflow: visible;
+        max-height: none;
+      }
+      table {
+        min-width: 0;
+      }
+      th {
+        position: static;
+        color: black;
+      }
+      tr {
+        break-inside: avoid;
+      }
+      td,
+      th {
+        padding: 4px;
+      }
+      td a {
+        font-size: 12px;
+      }
+      img {
+        height: 42px;
+        width: 50px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+    }
+    header,
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    header {
+      justify-content: space-between;
+    }
+    #language {
+      background: #253e36;
+      color: white;
+    }
+    @media print {
+      header label {
+        display: none;
+      }
+    }
+    @media (max-width: 650px) {
+      nav > * {
+        max-width: 100%;
+        flex: 1 1 145px;
+      }
+      section {
+        max-height: 65vh;
+      }
+      td:nth-child(2) {
+        position: sticky;
+        left: 0;
+        background: white;
+      }
+      th {
+        z-index: 1;
+      }
+    }
+  </style>
+  <body>
+    <header>
+      <strong id="edition"></strong
+      ><label
+        ><span id="label"></span>
+        <select id="language">
+          <option lang="en" value="en">English</option>
+          <option lang="es" value="es">Español</option>
+        </select></label
+      >
+    </header>
+    <h1></h1>
+    <p id="intro"></p>
+    <nav>
+      <input id="query" type="search" /><select id="size"></select
+      ><select id="styleFilter"></select
+      ><select id="order"></select
+      ><button id="print"></button><output aria-live="polite"></output>
+    </nav>
+    <p id="guide"></p>
+    <section>
+      <table>
+        <thead>
+          <tr></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <p id="legend"></p>
+    <footer>
+      <a href="https://www.nespresso.com/mx/es/order/capsules/vertuo"></a> ·
+      <span></span>
+    </footer>
+    <script>
+      const catalog = CATALOG_PLACEHOLDER;
+      const strings = {
+        en: {
+          edition: "NESPRESSO MEXICO  /  DECEMBER 2026",
+          label: "Language",
+          title: "Vertuo · Capsule guide",
+          intro:
+            "Search by name, flavor or aroma. Select a coffee name to open its official product page in Spanish.",
+          query: "Try cocoa, floral or decaf",
+          size: "All cup sizes",
+          print: "Print / PDF",
+          guide:
+            "These serving suggestions are based on each coffee’s flavor. Cup size refers to coffee alone. Milk amounts are measured before frothing.",
+          legend:
+            "A dash means Nespresso gives no intensity rating. Roast is shown on a 1–5 scale or described when no score is available. US fluid ounces are rounded to one decimal place.",
+          source: "Nespresso Mexico catalog",
+          credit:
+            "Includes individual capsules and seasonal editions. Excludes variety packs. Photos by Nespresso.",
+          headers: [
+            "Capsule",
+            "Name",
+            "Coffee type",
+            "Flavor notes",
+            "Aroma profile",
+            "Cup size",
+            "Intensity",
+            "Roast",
+            "Serving suggestion",
+          ],
+          modes: [
+            "All preparations",
+            "All iced drinks",
+            "Iced without milk",
+            "Cold milk",
+            "Warm milk",
+            "Hot milk",
+            "Hot black coffee",
+          ],
+          sort: ["Smallest cup first", "Highest intensity first", "Name A–Z"],
+          tags: ["Decaf", "Flavored", "For milk", "Half-caf"],
+          noMilk: "No milk",
+          of: "of",
+          empty: "No results. Try another search or filter.",
+        },
+        es: {
+          edition: "NESPRESSO MÉXICO  /  DICIEMBRE 2026",
+          label: "Idioma",
+          title: "Vertuo · Guía de cápsulas",
+          intro:
+            "Busca por nombre, sabor o aroma. Selecciona el nombre de un café para consultar su ficha oficial.",
+          query: "Ej. cacao, floral o descafeinado",
+          size: "Todas las tazas",
+          print: "Imprimir / PDF",
+          guide:
+            "Las recomendaciones se basan en el sabor de cada café. La taza indica el volumen de café solo. La leche se mide antes de espumar.",
+          legend:
+            "La raya indica que Nespresso no asigna intensidad. El tueste se muestra en una escala de 1 a 5 o se describe cuando falta la cifra. Las onzas líquidas estadounidenses se redondean a un decimal.",
+          source: "Catálogo de Nespresso México",
+          credit:
+            "Incluye cápsulas individuales y ediciones de temporada. Se excluyen los paquetes surtidos. Fotos de Nespresso.",
+          headers: [
+            "Cápsula",
+            "Nombre",
+            "Tipo de café",
+            "Notas de sabor",
+            "Perfil aromático",
+            "Taza",
+            "Intensidad",
+            "Tueste",
+            "Recomendación",
+          ],
+          modes: [
+            "Todas las preparaciones",
+            "Todas las bebidas frías",
+            "Frío sin leche",
+            "Leche fría",
+            "Leche tibia",
+            "Leche caliente",
+            "Caliente solo",
+          ],
+          sort: ["De menor a mayor taza", "Más intensos primero", "Nombre A–Z"],
+          tags: [
+            "Descafeinado",
+            "Saborizado",
+            "Para leche",
+            "Cafeína reducida",
+          ],
+          noMilk: "Sin leche",
+          of: "de",
+          empty: "Sin resultados. Cambia la búsqueda o los filtros.",
+        },
+      };
+      const $ = (s) => document.querySelector(s),
+        language = $("#language"),
+        size = $("#size"),
+        prep = $("#styleFilter"),
+        order = $("#order"),
+        query = $("#query");
+      const modes = ["", "allIced", "iced", "cold", "warm", "hot", "black"];
+      const clean = (s) =>
+        s
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+      const amount = (n) => (n / 29.57353).toFixed(1) + " oz / " + n + " ml";
+      function options(el, values, labels) {
+        const old = el.value;
+        el.replaceChildren(...values.map((v, i) => new Option(labels[i], v)));
+        el.value = values.includes(old) ? old : values[0];
+        el.setAttribute("aria-label", labels[0]);
+      }
+      function localize() {
+        const lang = language.value,
+          s = strings[lang];
+        document.documentElement.lang = lang;
+        document.title = $("h1").textContent = s.title;
+        for (const id of [
+          "edition",
+          "label",
+          "intro",
+          "guide",
+          "print",
+          "legend",
+        ])
+          $("#" + id).textContent = s[id];
+        $("footer a").textContent = s.source;
+        $("footer span").textContent = s.credit;
+        query.placeholder = s.query;
+        query.setAttribute("aria-label", s.query);
+        const cups = [...new Set(catalog.map((c) => c.ml))].sort(
+          (a, b) => a - b,
+        );
+        options(
+          size,
+          ["", ...cups.map(String)],
+          [
+            s.size,
+            ...cups.map(
+              (n) =>
+                catalog.find((c) => c.ml === n)[lang].type + " · " + n + " ml",
+            ),
+          ],
+        );
+        options(prep, modes, s.modes);
+        options(order, ["size", "level", "name"], s.sort);
+        $("thead tr").innerHTML = s.headers
+          .map((h) => '<th scope="col">' + h + "</th>")
+          .join("");
+        render();
+      }
+      function tag(c, s) {
+        const id = Number(c.id);
+        return c.name.includes("Decaffeinato")
+          ? s.tags[0]
+          : [1, 2, 6, 7, 8, 9].includes(id)
+            ? s.tags[1]
+            : [10, 11].includes(id)
+              ? s.tags[2]
+              : id === 13
+                ? s.tags[3]
+                : "";
+      }
+      function render() {
+        const lang = language.value,
+          s = strings[lang],
+          term = clean(query.value.trim());
+        const rows = catalog
+          .filter((c) => {
+            if (size.value && c.ml !== Number(size.value)) return false;
+            if (
+              prep.value &&
+              (prep.value === "allIced"
+                ? !["cold", "iced"].includes(c.en.mode)
+                : c.en.mode !== prep.value)
+            )
+              return false;
+            return clean(
+              [
+                c.name,
+                ...["en", "es"].flatMap((l) => [
+                  tag(c, strings[l]),
+                  ...Object.values(c[l]),
+                ]),
+              ].join(" "),
+            ).includes(term);
+          })
+          .sort(
+            (a, b) =>
+              (order.value === "size"
+                ? a.ml - b.ml
+                : order.value === "level"
+                  ? b.level - a.level
+                  : 0) || a.name.localeCompare(b.name, lang),
+          );
+        $("output").textContent =
+          rows.length + " " + s.of + " " + catalog.length;
+        $("tbody").innerHTML =
+          rows
+            .map((c) => {
+              const x = c[lang],
+                mode = s.modes[modes.indexOf(c.en.mode)];
+              return `<tr><td><img loading="lazy" src="${c.image}" alt="${c.name}"></td>
+ <td><a href="${c.url}" target="_blank" rel="noopener">${c.name}</a><small>${tag(c, s)}</small></td>
+ <td>${x.type}</td><td>${x.notes}</td><td>${x.aroma}</td><td>${amount(c.ml)}</td>
+ <td>${c.level || "—"}<div style="width:${6 * c.level}px"></div></td><td>${x.roast}</td>
+ <td><b>${mode}</b><br>${c.milk ? amount(c.milk) : s.noMilk}<br>${x.tip}</td></tr>`;
+            })
+            .join("") || `<tr><td colspan="9">${s.empty}</td></tr>`;
+      }
+      try {
+        language.value =
+          localStorage.getItem("barista.language") === "es" ? "es" : "en";
+      } catch {}
+      language.onchange = () => {
+        localize();
+        try {
+          localStorage.setItem("barista.language", language.value);
+        } catch {}
+      };
+      query.oninput = size.onchange = prep.onchange = order.onchange = render;
+      $("#print").onclick = () => window.print();
+      localize();
+    </script>
+  </body>
+</html>

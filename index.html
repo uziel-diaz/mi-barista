@@ -1,16 +1,447 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vertuo · Guía de café</title>
-<style>
-body{margin:3vw auto;width:94%;max-width:1450px;background:#faf7f0;color:#35261d;font:15px/1.4 system-ui}h1{font:normal clamp(34px,5vw,62px) Georgia;margin:10px 0}strong,small{color:#93522f;letter-spacing:1px}p{max-width:1000px}input,select,button{padding:12px;border:1px solid #cebfae;background:white;color:inherit;border-radius:7px;font:inherit;margin:4px 0}button{cursor:pointer}output{padding:10px;font-weight:bold}section{overflow:auto;max-height:73vh;margin-top:16px;border-radius:10px}table{width:100%;border-spacing:0;background:white;min-width:1170px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e8dfd2}th{background:#253e36;color:white;position:sticky;top:0;font-weight:500}td:nth-child(2){width:15%}td:nth-child(6){white-space:nowrap}td:last-child{width:21%;background:#f7f1e6}tr:hover{background:#faf3e5}img{width:74px;height:68px;object-fit:contain;display:block}a{color:#24483b;text-underline-offset:3px}td a{font:bold 18px Georgia;text-decoration:none}a:hover{text-decoration:underline}small{display:block}div{height:5px;background:#ae6236;border-radius:4px;margin-top:5px}
-@page{size:A4 landscape;margin:10mm}@media print{body{width:100%;margin:0;font-size:10px}nav{display:none}section{overflow:visible;max-height:none}table{min-width:0}th{position:static;color:black}tr{break-inside:avoid}td,th{padding:4px}td a{font-size:12px}img{height:42px;width:50px}h1{font-size:24px}}
-</style>
-<strong>NESPRESSO MÉXICO　 /　 DICIEMBRE 2026</strong><h1>Vertuo · Guía de cápsulas</h1>
-<p>Filtra por preparación o busca por nombre, sabor o aroma. Selecciona el nombre de un café para consultar su ficha oficial.</p>
-<nav><input id="q" type="search" placeholder="Ej. cacao, floral, descafeinado" size="27"><select id="cup"><option value="">Todas las tazas</option><option value="25">Ristretto · 25 ml</option><option value="40">Espresso · 40 ml</option><option value="80">Doble espresso · 80 ml</option><option value="150">Gran Lungo · 150 ml</option><option value="230">Americano · 230 ml</option><option value="355">Alto · 355 ml</option><option value="535">Jarra · 535 ml</option></select> <select id="prep" aria-label="Preparación"><option value="">Todas las preparaciones</option><option value="frio">Frío con hielos</option><option value="hielo">Frío sin leche</option><option value="fría">Leche fría</option><option value="tibia">Leche tibia</option><option value="caliente">Leche caliente</option><option value="solo">Caliente solo</option></select> <select id="sorter"><option value="m">De menor a mayor taza</option><option value="v">Más intensos primero</option><option value="n">Nombre A–Z</option></select> <button onclick="print()">Imprimir / PDF</button><output id="count">44 de 44</output></nav>
-<p>Las recomendaciones son sugerencias propias según el sabor de cada café. La columna «Taza» indica el café solo. La última columna indica la leche adicional, medida antes de espumar.</p><section><table><thead><tr><th>Cápsula</th><th>Nombre</th><th>Tipo de café</th><th>Notas de sabor</th><th>Perfil aromático</th><th>Taza</th><th>Intensidad</th><th>Tueste</th><th>Recomendación</th></tr></thead><tbody><tr data-prep="solo" data-v="9" data-m="25"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/27750724108318/C-1131-ResponsivePLPImage.png" alt="Ristretto Classico"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-ristretto-classico">Ristretto Classico</a><small></small></td><td>Ristretto</td><td>Moras y tostado intenso</td><td>Frutal y tostado</td><td><b>0.8 oz</b><br>25 ml</td><td>9<div style="width:54px"></div></td><td>4 / 5</td><td><b>Caliente · solo</b><br>Sin leche<br>Sírvelo recién hecho en una taza pequeña precalentada.</td></tr><tr data-prep="caliente" data-v="12" data-m="25"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/27750715260958.png" alt="Ristretto Intenso"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-ristretto-intenso">Ristretto Intenso</a><small></small></td><td>Ristretto</td><td>Madera y especias picantes</td><td>Amaderado y potente</td><td><b>0.8 oz</b><br>25 ml</td><td>12<div style="width:72px"></div></td><td>4 / 5</td><td><b>Leche caliente</b><br>0.5 oz / 15 ml<br>Corona con una cucharada de leche espumada.</td></tr><tr data-prep="caliente" data-v="9" data-m="40"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17190297239582/altissio-2x.png" alt="Altissio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-altissio">Altissio</a><small></small></td><td>Espresso</td><td>Cacao y cereal tostado</td><td>Cremoso y tostado</td><td><b>1.4 oz</b><br>40 ml</td><td>9<div style="width:54px"></div></td><td>Corto e intenso</td><td><b>Leche caliente</b><br>2.7 oz / 80 ml<br>Espuma bien la leche para un capuchino.</td></tr><tr data-prep="caliente" data-v="9" data-m="40"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17190297796638/altissio-decaffeinato-2x.png" alt="Altissio Decaffeinato"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-altissio-decaffeinato">Altissio Decaffeinato</a><small>Descafeinado</small></td><td>Espresso</td><td>Cacao y cereal tostado</td><td>Cremoso y tostado</td><td><b>1.4 oz</b><br>40 ml</td><td>9<div style="width:54px"></div></td><td>3 / 5</td><td><b>Leche caliente</b><br>1.4 oz / 40 ml<br>Mezcla a partes iguales para un cortado.</td></tr><tr data-prep="fría" data-v="11" data-m="40"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17200619192350/diavolitto-2x.png" alt="Diavolitto"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-diavolitto">Diavolitto</a><small></small></td><td>Espresso</td><td>Roble y especias</td><td>Madera y cuero</td><td><b>1.4 oz</b><br>40 ml</td><td>11<div style="width:66px"></div></td><td>Intenso, por separado</td><td><b>Frío · leche fría</b><br>3.0 oz / 90 ml<br>Vierte sobre 3 hielos y leche para un latte intenso.</td></tr><tr data-prep="caliente" data-v="11" data-m="40"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299760513054/il-caffe-2x.png" alt="Il Caffè"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-il-caffe">Il Caffè</a><small></small></td><td>Espresso</td><td>Cereales muy tostados</td><td>Intenso y complejo</td><td><b>1.4 oz</b><br>40 ml</td><td>11<div style="width:66px"></div></td><td>5 / 5</td><td><b>Leche caliente</b><br>1.0 oz / 30 ml<br>Prueba un cortado con una capa fina de espuma.</td></tr><tr data-prep="tibia" data-v="6" data-m="40"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299417628702/orafio-2x.png" alt="Orafio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-orafio">Orafio</a><small></small></td><td>Espresso</td><td>Caramelo y regaliz</td><td>Dulce y especiado</td><td><b>1.4 oz</b><br>40 ml</td><td>6<div style="width:36px"></div></td><td>3 / 5</td><td><b>Leche tibia</b><br>1.0 oz / 30 ml<br>Añade leche sin azúcar para apreciar el caramelo.</td></tr><tr data-prep="tibia" data-v="4" data-m="40"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299759890462/voltesso-2x.png" alt="Voltesso"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-voltesso">Voltesso</a><small></small></td><td>Espresso</td><td>Galleta y vino</td><td>Dulce y delicado</td><td><b>1.4 oz</b><br>40 ml</td><td>4<div style="width:24px"></div></td><td>Ligero y prolongado en lotes distintos</td><td><b>Leche tibia</b><br>0.7 oz / 20 ml<br>Añade solo un chorrito para preservar la nota de galleta.</td></tr><tr data-prep="caliente" data-v="0" data-m="80"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17190300844062/bianco-doppio-2x.png" alt="Bianco Doppio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-de-cafe-bianco-doppio">Bianco Doppio</a><small>Para leche</small></td><td>Doble espresso</td><td>Fruta y bizcocho con leche</td><td>Dulce y lácteo</td><td><b>2.7 oz</b><br>80 ml</td><td>—<div style="width:0px"></div></td><td>1 / 5</td><td><b>Leche caliente</b><br>4.1 oz / 120 ml<br>Espuma la leche y añade el café lentamente para un latte.</td></tr><tr data-prep="fría" data-v="6" data-m="80"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/52116002734110/crystal-spark-double-espresso-2.png" alt="Crystal Spark Double Espresso "></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-crystal-spark-doble-espresso">Crystal Spark Double Espresso </a><small></small></td><td>Doble espresso</td><td>Galleta, fruta y cacao</td><td>Frutal y dulce</td><td><b>2.7 oz</b><br>80 ml</td><td>6<div style="width:36px"></div></td><td>3 / 5</td><td><b>Frío · leche fría</b><br>3.0 oz / 90 ml<br>Sirve sobre 4 hielos para destacar la fruta.</td></tr><tr data-prep="caliente" data-v="8" data-m="80"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17200613589022/chiaro-2x.png" alt="Double Espresso Chiaro"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-double-espresso-chiaro">Double Espresso Chiaro</a><small></small></td><td>Doble espresso</td><td>Cereal tostado y madera</td><td>Terroso y amaderado</td><td><b>2.7 oz</b><br>80 ml</td><td>8<div style="width:48px"></div></td><td>Corto e intenso</td><td><b>Leche caliente</b><br>3.4 oz / 100 ml<br>Usa leche con microespuma para un flat white.</td></tr><tr data-prep="fría" data-v="8" data-m="80"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/34710541402142/double-espresso-chiaro-decaffeinato-plp.png" alt="Double Espresso Chiaro Decaffeinato"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/double-espresso-chiaro-cafe-descafeinado">Double Espresso Chiaro Decaffeinato</a><small>Descafeinado</small></td><td>Doble espresso</td><td>Cereal tostado y madera</td><td>Terroso y amaderado</td><td><b>2.7 oz</b><br>80 ml</td><td>8<div style="width:48px"></div></td><td>3 / 5</td><td><b>Frío · leche fría</b><br>3.0 oz / 90 ml<br>Vierte el café sobre la leche y 4 hielos.</td></tr><tr data-prep="fría" data-v="5" data-m="80"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17200621944862/dolce-2x.png" alt="Double Espresso Dolce"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/double-espresso-dolce-cafe">Double Espresso Dolce</a><small></small></td><td>Doble espresso</td><td>Caramelo, malta y fruta</td><td>Dulce y malteado</td><td><b>2.7 oz</b><br>80 ml</td><td>5<div style="width:30px"></div></td><td>3 / 5</td><td><b>Frío · leche fría</b><br>4.1 oz / 120 ml<br>Sirve con 4 hielos para un latte suave.</td></tr><tr data-prep="caliente" data-v="11" data-m="80"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299753631774/scuro-2x.png" alt="Double Espresso Scuro"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/double-espresso-scuro-cafe-vertuo">Double Espresso Scuro</a><small></small></td><td>Doble espresso</td><td>Cacao y tostado intenso</td><td>Oscuro y ahumado</td><td><b>2.7 oz</b><br>80 ml</td><td>11<div style="width:66px"></div></td><td>Intenso, por separado</td><td><b>Leche caliente</b><br>5.1 oz / 150 ml<br>Prepara un latte con espuma fina y cacao.</td></tr><tr data-prep="tibia" data-v="6" data-m="150"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17190300778526/arondio-2x.png" alt="Arondio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-arondio">Arondio</a><small></small></td><td>Gran Lungo</td><td>Cereal y caramelo</td><td>Suave y ligeramente ácido</td><td><b>5.1 oz</b><br>150 ml</td><td>6<div style="width:36px"></div></td><td>Por separado, Colombia ligero</td><td><b>Leche tibia</b><br>1.0 oz / 30 ml<br>Añade un toque de leche para suavizar la acidez.</td></tr><tr data-prep="tibia" data-v="7" data-m="150"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17200617521182/costa-rica-2x.png" alt="Costa Rica"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/costa-rica-cafe-vertuo">Costa Rica</a><small></small></td><td>Gran Lungo</td><td>Malta y cereal dulce</td><td>Malteado y limpio</td><td><b>5.1 oz</b><br>150 ml</td><td>7<div style="width:42px"></div></td><td>4 / 5</td><td><b>Leche tibia</b><br>1.5 oz / 45 ml<br>Prueba con leche de avena para acompañar la malta.</td></tr><tr data-prep="solo" data-v="4" data-m="150"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17200623288350/ethiopia-2x.png" alt="Ethiopia"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-ethiopia">Ethiopia</a><small></small></td><td>Gran Lungo</td><td>Arándano maduro y flores</td><td>Floral y almizclado</td><td><b>5.1 oz</b><br>150 ml</td><td>4<div style="width:24px"></div></td><td>2 / 5</td><td><b>Caliente · solo</b><br>Sin leche<br>Deja que se entibie para distinguir el arándano.</td></tr><tr data-prep="caliente" data-v="8" data-m="150"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17201088299038/fortado-2x.png" alt="Fortado"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-fortado">Fortado</a><small></small></td><td>Gran Lungo</td><td>Cacao y roble</td><td>Amaderado y tostado</td><td><b>5.1 oz</b><br>150 ml</td><td>8<div style="width:48px"></div></td><td>Por separado, prolongado</td><td><b>Leche caliente</b><br>2.0 oz / 60 ml<br>Añade espuma de leche para equilibrar el roble.</td></tr><tr data-prep="caliente" data-v="8" data-m="150"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17201088626718/fortado-decaffeinato-2x.png" alt="Fortado Decaffeinato"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsulas-de-cafe-descafeinado-fortado">Fortado Decaffeinato</a><small>Descafeinado</small></td><td>Gran Lungo</td><td>Cacao y roble</td><td>Amaderado y tostado</td><td><b>5.1 oz</b><br>150 ml</td><td>8<div style="width:48px"></div></td><td>4 / 5</td><td><b>Leche caliente</b><br>2.0 oz / 60 ml<br>Prueba con una capa fina de espuma.</td></tr><tr data-prep="solo" data-v="4" data-m="150"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299124846622/inizio-2x.png" alt="Inizio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-inizio">Inizio</a><small></small></td><td>Gran Lungo</td><td>Cereales tostados y flores</td><td>Floral y delicado</td><td><b>5.1 oz</b><br>150 ml</td><td>4<div style="width:24px"></div></td><td>2 / 5</td><td><b>Caliente · solo</b><br>Sin leche<br>Deja reposar un minuto para apreciar las notas florales.</td></tr><tr data-prep="caliente" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17452696895518/C-0290-ResponsivePLPImage.png" alt="Bianco Forte"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-leche-bianco-forte">Bianco Forte</a><small>Para leche</small></td><td>Americano</td><td>Cereales tostados con leche</td><td>Potente y tostado</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>Por separado, en parte oscuro</td><td><b>Leche caliente</b><br>1.7 oz / 50 ml<br>Vierte el café sobre la leche para mantener el sabor intenso.</td></tr><tr data-prep="fría" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/52025681772574/C-1408-PLP-320x320.png" alt="Blueberry Cheesecake"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-blueberry-cheesecake-vertuo">Blueberry Cheesecake</a><small>Saborizado</small></td><td>Americano</td><td>Arándano, queso crema y caramelo</td><td>Frutal y lácteo</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>2 / 5</td><td><b>Frío · leche fría</b><br>2.0 oz / 60 ml<br>Usa 5 hielos y leche entera para una textura cremosa.</td></tr><tr data-prep="hielo" data-v="5" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/26582353870878/el-salvador-2x.png" alt="El Salvador"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-master-origins-el-salvador">El Salvador</a><small></small></td><td>Americano</td><td>Fruta dulce y cereales</td><td>Frutal y suave</td><td><b>7.8 oz</b><br>230 ml</td><td>5<div style="width:30px"></div></td><td>2 / 5</td><td><b>Frío · con hielos</b><br>Sin leche<br>Sirve con 5 hielos para resaltar las notas frutales.</td></tr><tr data-prep="fría" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17452249612318/golden-caramel-2x.png" alt="Golden Caramel"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/golden-caramel-cafe">Golden Caramel</a><small>Saborizado</small></td><td>Americano</td><td>Caramelo y galleta</td><td>Dulce y cremoso</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>2 / 5</td><td><b>Frío · leche fría</b><br>2.0 oz / 60 ml<br>Sirve con 5 hielos y una pizca de sal.</td></tr><tr data-prep="tibia" data-v="5" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17201092952094/half-caffeinato-2x.png" alt="Half Caffeinato"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/half-caffeinato-cafe-vertuo">Half Caffeinato</a><small>Cafeína reducida</small></td><td>Americano</td><td>Malta y galleta</td><td>Dulce y malteado</td><td><b>7.8 oz</b><br>230 ml</td><td>5<div style="width:30px"></div></td><td>Por separado, en parte ligero</td><td><b>Leche tibia</b><br>1.5 oz / 45 ml<br>Usa poca espuma para resaltar la malta.</td></tr><tr data-prep="caliente" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/51208004829214/C-1406-PLP-320x320.png" alt="Hazelnut Brownie"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-hazelnut-brownie-vertuo">Hazelnut Brownie</a><small>Saborizado</small></td><td>Americano</td><td>Brownie, nuez y avellana</td><td>Chocolate y frutos secos</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>2 / 5</td><td><b>Leche caliente</b><br>2.0 oz / 60 ml<br>Añade espuma y una pizca de cacao.</td></tr><tr data-prep="fría" data-v="9" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299413729310/intenso-2x.png" alt="Intenso"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/intenso-cafe-vertuo">Intenso</a><small></small></td><td>Americano</td><td>Caramelo y azúcar mascabado</td><td>Dulce y tostado</td><td><b>7.8 oz</b><br>230 ml</td><td>9<div style="width:54px"></div></td><td>Por separado, arábica intenso</td><td><b>Frío · leche fría</b><br>2.5 oz / 75 ml<br>Usa 5 hielos y leche entera para suavizar el tueste.</td></tr><tr data-prep="tibia" data-v="6" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299760119838/kahawa-ya-congo-2x.png" alt="Kahawa Ya Congo"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-de-cafe-reviving-origins-congo-vertuo">Kahawa Ya Congo</a><small></small></td><td>Americano</td><td>Fruta y galleta</td><td>Frutal y cereal</td><td><b>7.8 oz</b><br>230 ml</td><td>6<div style="width:36px"></div></td><td>2 / 5</td><td><b>Leche tibia</b><br>1.0 oz / 30 ml<br>Agrega un chorrito para realzar la nota de galleta.</td></tr><tr data-prep="hielo" data-v="5" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17200621879326/colombia-2x.png" alt="Master Origin Colombia"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/master-origin-colombia-vertuo-coffee-pods">Master Origin Colombia</a><small></small></td><td>Americano</td><td>Manzana confitada y frutos rojos</td><td>Frutal y vinoso</td><td><b>7.8 oz</b><br>230 ml</td><td>5<div style="width:30px"></div></td><td>1 / 5</td><td><b>Frío · con hielos</b><br>Sin leche<br>Usa 5 hielos y un trocito de piel de naranja.</td></tr><tr data-prep="tibia" data-v="6" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/44214260498462/melozio.png" alt="Melozio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-melozio">Melozio</a><small></small></td><td>Americano</td><td>Cereal tostado y galleta</td><td>Suave, con miel</td><td><b>7.8 oz</b><br>230 ml</td><td>6<div style="width:36px"></div></td><td>Por separado</td><td><b>Leche tibia</b><br>1.5 oz / 45 ml<br>Mezcla suavemente para conservar la crema.</td></tr><tr data-prep="tibia" data-v="6" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/14446712553502/melozio-decaffeinato-XL.png" alt="Melozio Decaffeinato"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-melozio-decaffeinato">Melozio Decaffeinato</a><small>Descafeinado</small></td><td>Americano</td><td>Cereal tostado y galleta</td><td>Suave, con miel</td><td><b>7.8 oz</b><br>230 ml</td><td>6<div style="width:36px"></div></td><td>3 / 5</td><td><b>Leche tibia</b><br>1.0 oz / 30 ml<br>Añade la leche poco a poco para conservar las notas de miel.</td></tr><tr data-prep="solo" data-v="7" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299416907806/mexico-2x.png" alt="México"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-master-origin-mexico">México</a><small></small></td><td>Americano</td><td>Especias y madera</td><td>Tostado y especiado</td><td><b>7.8 oz</b><br>230 ml</td><td>7<div style="width:42px"></div></td><td>4 / 5</td><td><b>Caliente · solo</b><br>Sin leche<br>Prueba el primer sorbo sin azúcar para apreciar las especias.</td></tr><tr data-prep="hielo" data-v="7" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299416973342/odacio-2x.png" alt="Odacio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-odacio">Odacio</a><small></small></td><td>Americano</td><td>Cereal tostado y fruta</td><td>Frutal y vivo</td><td><b>7.8 oz</b><br>230 ml</td><td>7<div style="width:42px"></div></td><td>Por separado, Nicaragua prolongado</td><td><b>Frío · con hielos</b><br>Sin leche<br>Sirve con 5 hielos y una tira de piel de limón.</td></tr><tr data-prep="caliente" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17452242108446/rich-chocolate-2x.png" alt="Rich Chocolate"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/rich-chocolate-cafe">Rich Chocolate</a><small>Saborizado</small></td><td>Americano</td><td>Chocolate oscuro, almendra y cereal</td><td>Cacao y frutos secos</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>2 / 5</td><td><b>Leche caliente</b><br>2.0 oz / 60 ml<br>Prueba con leche de almendra sin azúcar.</td></tr><tr data-prep="tibia" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17452241649694/roasted-hazelnut-2x.png" alt="Roasted Hazelnut"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/roasted-hazelnut-cafe">Roasted Hazelnut</a><small>Saborizado</small></td><td>Americano</td><td>Avellana tostada y caramelo</td><td>Galleta y frutos secos</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>2 / 5</td><td><b>Leche tibia</b><br>1.5 oz / 45 ml<br>Prueba con leche de avena y poca espuma.</td></tr><tr data-prep="hielo" data-v="2" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299753697310/solelio-2x.png" alt="Solelio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-solelio">Solelio</a><small></small></td><td>Americano</td><td>Frutos rojos y cítricos</td><td>Frutal y fresco</td><td><b>7.8 oz</b><br>230 ml</td><td>2<div style="width:12px"></div></td><td>Por separado, en parte ligero</td><td><b>Frío · con hielos</b><br>Sin leche<br>Enfría antes de servir con 4 hielos para evitar diluirlo.</td></tr><tr data-prep="caliente" data-v="10" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/51620654153758/C-1339-VL-Responsive-plp.png" alt="Starbucks® Caffè Verona®"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/starbucks-caffe-verona">Starbucks® Caffè Verona®</a><small></small></td><td>Americano</td><td>Cacao oscuro y caramelo</td><td>Dulce y tostado</td><td><b>7.8 oz</b><br>230 ml</td><td>10<div style="width:60px"></div></td><td>Intenso</td><td><b>Leche caliente</b><br>2.5 oz / 75 ml<br>Espuma la leche para suavizar el cacao oscuro.</td></tr><tr data-prep="tibia" data-v="7" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/51709110452254/C-1341-VL-Responsive-plp.png" alt="Starbucks® Single Origin Colombia"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/starbucks-single-origin-colombia">Starbucks® Single Origin Colombia</a><small></small></td><td>Americano</td><td>Nuez y flores</td><td>Floral y equilibrado</td><td><b>7.8 oz</b><br>230 ml</td><td>7<div style="width:42px"></div></td><td>Medio</td><td><b>Leche tibia</b><br>1.0 oz / 30 ml<br>Un toque de leche conserva la nota de nuez.</td></tr><tr data-prep="solo" data-v="8" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/33724654813214/stormio-plp.png" alt="Stormio"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-stormio">Stormio</a><small></small></td><td>Americano</td><td>Especias, madera y cereal</td><td>Especiado y profundo</td><td><b>7.8 oz</b><br>230 ml</td><td>8<div style="width:48px"></div></td><td>Oscuro y lento</td><td><b>Caliente · solo</b><br>Sin leche<br>Remueve la crema antes de probar las notas especiadas.</td></tr><tr data-prep="fría" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17452245155870/sweet-vanilla-2x.png" alt="Sweet Vanilla"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/sweet-vanilla-cafe">Sweet Vanilla</a><small>Saborizado</small></td><td>Americano</td><td>Vainilla, galleta y cereal</td><td>Dulce y avainillado</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>2 / 5</td><td><b>Frío · leche fría</b><br>2.5 oz / 75 ml<br>Usa 5 hielos y termina con espuma fría.</td></tr><tr data-prep="tibia" data-v="0" data-m="230"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/34718154948638/C-1306-VL-Responsive-plp-image.png" alt="Sweet Vanilla Decaffeinato"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-descafeinado-vainilla">Sweet Vanilla Decaffeinato</a><small>Descafeinado</small></td><td>Americano</td><td>Vainilla, galleta y cereal</td><td>Dulce y avainillado</td><td><b>7.8 oz</b><br>230 ml</td><td>—<div style="width:0px"></div></td><td>2 / 5</td><td><b>Leche tibia</b><br>2.0 oz / 60 ml<br>Agrega una pizca de canela.</td></tr><tr data-prep="tibia" data-v="4" data-m="355"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/26427418312734/C-1094-alto-ambrato-PLPimage320320.png" alt="Alto Ambrato"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/alto-ambrato-cafe">Alto Ambrato</a><small></small></td><td>Alto</td><td>Pan tostado y miel</td><td>Ligero y dulce</td><td><b>12.0 oz</b><br>355 ml</td><td>4<div style="width:24px"></div></td><td>2 / 5</td><td><b>Leche tibia</b><br>2.0 oz / 60 ml<br>Prueba con leche de avena para acompañar las notas de pan.</td></tr><tr data-prep="fría" data-v="7" data-m="355"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/26427415986206/C-1095-alto-onice-PLPimage320320.png" alt="Alto Onice"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-de-cafe-alto-onice">Alto Onice</a><small></small></td><td>Alto</td><td>Madera y especias</td><td>Tostado y especiado</td><td><b>12.0 oz</b><br>355 ml</td><td>7<div style="width:42px"></div></td><td>3 / 5</td><td><b>Frío · leche fría</b><br>3.0 oz / 90 ml<br>Usa 6 hielos y un vaso grande de al menos 650 ml.</td></tr><tr data-prep="solo" data-v="0" data-m="535"><td><img src="https://www.nespresso.com/ecom/medias/sys_master/public/17299762282526/carafe-pour-over-style-intense-2x.png" alt="Carafe Pour-Over Style"></td><td><a target="_blank" rel="noopener" href="https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-carafe-estilo-pour-over">Carafe Pour-Over Style</a><small></small></td><td>Jarra</td><td>Tostado intenso y humo</td><td>Ahumado y profundo</td><td><b>18.1 oz</b><br>535 ml</td><td>—<div style="width:0px"></div></td><td>3 / 5</td><td><b>Caliente · solo</b><br>Sin leche<br>Remueve la jarra antes de repartir el café en tazas.</td></tr></tbody></table></section>
-<p>La raya indica que la marca no asigna intensidad. El tueste se muestra en una escala de 1 a 5 o se resume a partir de la ficha cuando falta la cifra. Las onzas líquidas estadounidenses se redondean a un decimal. Los volúmenes excluyen la leche.</p>
-<p>Fuente · <a href="https://www.nespresso.com/mx/es/order/capsules/vertuo">Catálogo de Nespresso México</a>. Incluye cápsulas individuales y ediciones de temporada. Se excluyen los paquetes surtidos. Las fotos son de Nespresso.</p>
-<script>
-const tb=document.querySelector('tbody'),rs=[...tb.rows],clean=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-function update(){let j=0;for(let row of rs){row.hidden=!!((prep.value && (prep.value=="frio"?!["fría","hielo"].includes(row.dataset.prep):prep.value!=row.dataset.prep))||(cup.value&&row.dataset.m!=cup.value)||!clean(row.textContent).includes(clean(q.value.trim())));if(!row.hidden)j++}count.value=j+' de 44'}
-q.oninput=cup.onchange=prep.onchange=update;sorter.onchange=()=>{let k=sorter.value;rs.sort((a,b)=>(k=='m'?a.dataset.m-b.dataset.m:k=='v'?b.dataset.v-a.dataset.v:0)||a.cells[1].textContent.localeCompare(b.cells[1].textContent,'es')).forEach(r=>tb.append(r))}
-</script></html>
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Vertuo · Coffee guide</title>
+  <style>
+    body {
+      margin: 3vw auto;
+      width: 94%;
+      max-width: 1450px;
+      background: #faf7f0;
+      color: #35261d;
+      font: 15px/1.4 system-ui;
+    }
+    h1 {
+      font: normal clamp(34px, 5vw, 62px) Georgia;
+      margin: 10px 0;
+    }
+    strong,
+    small {
+      color: #93522f;
+      letter-spacing: 1px;
+    }
+    p {
+      max-width: 1000px;
+    }
+    input,
+    select,
+    button {
+      padding: 12px;
+      border: 1px solid #cebfae;
+      background: white;
+      color: inherit;
+      border-radius: 7px;
+      font: inherit;
+      margin: 4px 0;
+    }
+    button {
+      cursor: pointer;
+    }
+    output {
+      padding: 10px;
+      font-weight: bold;
+    }
+    section {
+      overflow: auto;
+      max-height: 73vh;
+      margin-top: 16px;
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-spacing: 0;
+      background: white;
+      min-width: 1170px;
+    }
+    th,
+    td {
+      text-align: left;
+      padding: 10px;
+      border-bottom: 1px solid #e8dfd2;
+    }
+    th {
+      background: #253e36;
+      color: white;
+      position: sticky;
+      top: 0;
+      font-weight: 500;
+    }
+    td:nth-child(2) {
+      width: 15%;
+    }
+    td:nth-child(6) {
+      white-space: nowrap;
+    }
+    td:last-child {
+      width: 21%;
+      background: #f7f1e6;
+    }
+    tr:hover {
+      background: #faf3e5;
+    }
+    img {
+      width: 74px;
+      height: 68px;
+      object-fit: contain;
+      display: block;
+    }
+    a {
+      color: #24483b;
+      text-underline-offset: 3px;
+    }
+    td a {
+      font: bold 18px Georgia;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    small {
+      display: block;
+    }
+    div {
+      height: 5px;
+      background: #ae6236;
+      border-radius: 4px;
+      margin-top: 5px;
+    }
+    @page {
+      size: A4 landscape;
+      margin: 10mm;
+    }
+    @media print {
+      body {
+        width: 100%;
+        margin: 0;
+        font-size: 10px;
+      }
+      nav {
+        display: none;
+      }
+      section {
+        overflow: visible;
+        max-height: none;
+      }
+      table {
+        min-width: 0;
+      }
+      th {
+        position: static;
+        color: black;
+      }
+      tr {
+        break-inside: avoid;
+      }
+      td,
+      th {
+        padding: 4px;
+      }
+      td a {
+        font-size: 12px;
+      }
+      img {
+        height: 42px;
+        width: 50px;
+      }
+      h1 {
+        font-size: 24px;
+      }
+    }
+    header,
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    header {
+      justify-content: space-between;
+    }
+    #language {
+      background: #253e36;
+      color: white;
+    }
+    @media print {
+      header label {
+        display: none;
+      }
+    }
+    @media (max-width: 650px) {
+      nav > * {
+        max-width: 100%;
+        flex: 1 1 145px;
+      }
+      section {
+        max-height: 65vh;
+      }
+      td:nth-child(2) {
+        position: sticky;
+        left: 0;
+        background: white;
+      }
+      th {
+        z-index: 1;
+      }
+    }
+  </style>
+  <body>
+    <header>
+      <strong id="edition"></strong
+      ><label
+        ><span id="label"></span>
+        <select id="language">
+          <option lang="en" value="en">English</option>
+          <option lang="es" value="es">Español</option>
+        </select></label
+      >
+    </header>
+    <h1></h1>
+    <p id="intro"></p>
+    <nav>
+      <input id="query" type="search" /><select id="size"></select
+      ><select id="styleFilter"></select
+      ><select id="order"></select
+      ><button id="print"></button><output aria-live="polite"></output>
+    </nav>
+    <p id="guide"></p>
+    <section>
+      <table>
+        <thead>
+          <tr></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <p id="legend"></p>
+    <footer>
+      <a href="https://www.nespresso.com/mx/es/order/capsules/vertuo"></a> ·
+      <span></span>
+    </footer>
+    <script>
+      const catalog = [{"id":"0","name":"Crystal Spark Double Espresso","milk":90,"ml":80,"level":6,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/52116002734110/crystal-spark-double-espresso-2.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-crystal-spark-doble-espresso","es":{"notes":"Galleta, fruta y cacao","aroma":"Frutal y dulce","tip":"Sirve sobre 4 hielos para destacar la fruta.","roast":"3 de 5","type":"Doble espresso","mode":"fría"},"en":{"notes":"Biscuit, fruit and cocoa","aroma":"Fruity and sweet","tip":"Serve over 4 ice cubes to bring out the fruit.","roast":"3 of 5","type":"Double espresso","mode":"cold"}},{"id":"1","name":"Hazelnut Brownie","milk":60,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/51208004829214/C-1406-PLP-320x320.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-hazelnut-brownie-vertuo","es":{"notes":"Brownie, nuez y avellana","aroma":"Chocolate y frutos secos","tip":"Añade espuma y una pizca de cacao.","roast":"2 de 5","type":"Americano","mode":"caliente"},"en":{"notes":"Brownie, walnut and hazelnut","aroma":"Chocolate and nuts","tip":"Top with foam and a pinch of cocoa.","roast":"2 of 5","type":"Mug","mode":"hot"}},{"id":"2","name":"Blueberry Cheesecake","milk":60,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/52025681772574/C-1408-PLP-320x320.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-blueberry-cheesecake-vertuo","es":{"notes":"Arándano, queso crema y caramelo","aroma":"Frutal y lácteo","tip":"Usa 5 hielos y leche entera para una textura cremosa.","roast":"2 de 5","type":"Americano","mode":"fría"},"en":{"notes":"Blueberry, cream cheese and caramel","aroma":"Fruity and creamy","tip":"Use 5 ice cubes and whole milk for a creamy texture.","roast":"2 of 5","type":"Mug","mode":"cold"}},{"id":"3","name":"Starbucks® Single Origin Colombia","milk":30,"ml":230,"level":7,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/51709110452254/C-1341-VL-Responsive-plp.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/starbucks-single-origin-colombia","es":{"notes":"Nuez y flores","aroma":"Floral y equilibrado","tip":"Un toque de leche conserva la nota de nuez.","roast":"Medio","type":"Americano","mode":"tibia"},"en":{"notes":"Walnut and flowers","aroma":"Floral and balanced","tip":"A splash of milk keeps the walnut note distinct.","roast":"Medium","type":"Mug","mode":"warm"}},{"id":"4","name":"Starbucks® Caffè Verona®","milk":75,"ml":230,"level":10,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/51620654153758/C-1339-VL-Responsive-plp.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/starbucks-caffe-verona","es":{"notes":"Cacao oscuro y caramelo","aroma":"Dulce y tostado","tip":"Espuma la leche para suavizar el cacao oscuro.","roast":"Intenso","type":"Americano","mode":"caliente"},"en":{"notes":"Dark cocoa and caramel","aroma":"Sweet and roasted","tip":"Froth the milk to soften the dark cocoa flavor.","roast":"Dark","type":"Mug","mode":"hot"}},{"id":"5","name":"Sweet Vanilla Decaffeinato","milk":60,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/34718154948638/C-1306-VL-Responsive-plp-image.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-descafeinado-vainilla","es":{"notes":"Vainilla, galleta y cereal","aroma":"Dulce y avainillado","tip":"Agrega una pizca de canela.","roast":"2 de 5","type":"Americano","mode":"tibia"},"en":{"notes":"Vanilla, biscuit and cereal","aroma":"Sweet vanilla","tip":"Add a pinch of cinnamon.","roast":"2 of 5","type":"Mug","mode":"warm"}},{"id":"6","name":"Sweet Vanilla","milk":75,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17452245155870/sweet-vanilla-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/sweet-vanilla-cafe","es":{"notes":"Vainilla, galleta y cereal","aroma":"Dulce y avainillado","tip":"Usa 5 hielos y termina con espuma fría.","roast":"2 de 5","type":"Americano","mode":"fría"},"en":{"notes":"Vanilla, biscuit and cereal","aroma":"Sweet vanilla","tip":"Use 5 ice cubes and top with cold foam.","roast":"2 of 5","type":"Mug","mode":"cold"}},{"id":"7","name":"Rich Chocolate","milk":60,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17452242108446/rich-chocolate-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/rich-chocolate-cafe","es":{"notes":"Chocolate oscuro, almendra y cereal","aroma":"Cacao y frutos secos","tip":"Prueba con leche de almendra sin azúcar.","roast":"2 de 5","type":"Americano","mode":"caliente"},"en":{"notes":"Dark chocolate, almond and cereal","aroma":"Cocoa and nuts","tip":"Try unsweetened almond milk.","roast":"2 of 5","type":"Mug","mode":"hot"}},{"id":"8","name":"Roasted Hazelnut","milk":45,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17452241649694/roasted-hazelnut-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/roasted-hazelnut-cafe","es":{"notes":"Avellana tostada y caramelo","aroma":"Galleta y frutos secos","tip":"Prueba con leche de avena y poca espuma.","roast":"2 de 5","type":"Americano","mode":"tibia"},"en":{"notes":"Roasted hazelnut and caramel","aroma":"Biscuit and nuts","tip":"Try lightly frothed oat milk.","roast":"2 of 5","type":"Mug","mode":"warm"}},{"id":"9","name":"Golden Caramel","milk":60,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17452249612318/golden-caramel-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/golden-caramel-cafe","es":{"notes":"Caramelo y galleta","aroma":"Dulce y cremoso","tip":"Sirve con 5 hielos y una pizca de sal.","roast":"2 de 5","type":"Americano","mode":"fría"},"en":{"notes":"Caramel and biscuit","aroma":"Sweet and creamy","tip":"Serve with 5 ice cubes and a pinch of salt.","roast":"2 of 5","type":"Mug","mode":"cold"}},{"id":"10","name":"Bianco Forte","milk":50,"ml":230,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17452696895518/C-0290-ResponsivePLPImage.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-leche-bianco-forte","es":{"notes":"Cereales tostados con leche","aroma":"Potente y tostado","tip":"Vierte el café sobre la leche para mantener el sabor intenso.","roast":"Por separado, en parte oscuro","type":"Americano","mode":"caliente"},"en":{"notes":"Toasted cereal with milk","aroma":"Bold and roasted","tip":"Pour the coffee over the milk for a bold finish.","roast":"Split roast, partly dark","type":"Mug","mode":"hot"}},{"id":"11","name":"Bianco Doppio","milk":120,"ml":80,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17190300844062/bianco-doppio-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-de-cafe-bianco-doppio","es":{"notes":"Fruta y bizcocho con leche","aroma":"Dulce y lácteo","tip":"Espuma la leche y añade el café lentamente para un latte.","roast":"1 de 5","type":"Doble espresso","mode":"caliente"},"en":{"notes":"Fruit and sponge cake with milk","aroma":"Sweet and milky","tip":"Froth the milk and slowly pour in the coffee for a latte.","roast":"1 of 5","type":"Double espresso","mode":"hot"}},{"id":"13","name":"Half Caffeinato","milk":45,"ml":230,"level":5,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17201092952094/half-caffeinato-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/half-caffeinato-cafe-vertuo","es":{"notes":"Malta y galleta","aroma":"Dulce y malteado","tip":"Usa poca espuma para resaltar la malta.","roast":"Por separado, en parte ligero","type":"Americano","mode":"tibia"},"en":{"notes":"Malt and biscuit","aroma":"Sweet and malty","tip":"Use a thin layer of foam to highlight the malt.","roast":"Split roast, partly light","type":"Mug","mode":"warm"}},{"id":"14","name":"Melozio Decaffeinato","milk":30,"ml":230,"level":6,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/14446712553502/melozio-decaffeinato-XL.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-melozio-decaffeinato","es":{"notes":"Cereal tostado y galleta","aroma":"Suave, con miel","tip":"Añade la leche poco a poco para conservar las notas de miel.","roast":"3 de 5","type":"Americano","mode":"tibia"},"en":{"notes":"Toasted cereal and biscuit","aroma":"Mild with honey","tip":"Add milk gradually to preserve the honey notes.","roast":"3 of 5","type":"Mug","mode":"warm"}},{"id":"15","name":"Fortado Decaffeinato","milk":60,"ml":150,"level":8,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17201088626718/fortado-decaffeinato-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsulas-de-cafe-descafeinado-fortado","es":{"notes":"Cacao y roble","aroma":"Amaderado y tostado","tip":"Prueba con una capa fina de espuma.","roast":"4 de 5","type":"Gran Lungo","mode":"caliente"},"en":{"notes":"Cocoa and oak","aroma":"Woody and roasted","tip":"Try a thin layer of milk foam.","roast":"4 of 5","type":"Gran Lungo","mode":"hot"}},{"id":"16","name":"Altissio Decaffeinato","milk":40,"ml":40,"level":9,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17190297796638/altissio-decaffeinato-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-altissio-decaffeinato","es":{"notes":"Cacao y cereal tostado","aroma":"Cremoso y tostado","tip":"Mezcla a partes iguales para un cortado.","roast":"3 de 5","type":"Espresso","mode":"caliente"},"en":{"notes":"Cocoa and toasted cereal","aroma":"Creamy and roasted","tip":"Use equal parts coffee and milk for a cortado.","roast":"3 of 5","type":"Espresso","mode":"hot"}},{"id":"17","name":"Double Espresso Chiaro Decaffeinato","milk":90,"ml":80,"level":8,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/34710541402142/double-espresso-chiaro-decaffeinato-plp.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/double-espresso-chiaro-cafe-descafeinado","es":{"notes":"Cereal tostado y madera","aroma":"Terroso y amaderado","tip":"Vierte el café sobre la leche y 4 hielos.","roast":"3 de 5","type":"Doble espresso","mode":"fría"},"en":{"notes":"Toasted cereal and wood","aroma":"Earthy and woody","tip":"Pour the coffee over milk and 4 ice cubes.","roast":"3 of 5","type":"Double espresso","mode":"cold"}},{"id":"19","name":"Master Origin Colombia","milk":0,"ml":230,"level":5,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17200621879326/colombia-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/master-origin-colombia-vertuo-coffee-pods","es":{"notes":"Manzana confitada y frutos rojos","aroma":"Frutal y vinoso","tip":"Usa 5 hielos y un trocito de piel de naranja.","roast":"1 de 5","type":"Americano","mode":"hielo"},"en":{"notes":"Candied apple and red berries","aroma":"Fruity and wine-like","tip":"Add 5 ice cubes and a strip of orange zest.","roast":"1 of 5","type":"Mug","mode":"iced"}},{"id":"20","name":"El Salvador","milk":0,"ml":230,"level":5,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/26582353870878/el-salvador-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-master-origins-el-salvador","es":{"notes":"Fruta dulce y cereales","aroma":"Frutal y suave","tip":"Sirve con 5 hielos para resaltar las notas frutales.","roast":"2 de 5","type":"Americano","mode":"hielo"},"en":{"notes":"Sweet fruit and cereal","aroma":"Fruity and mild","tip":"Serve over 5 ice cubes to highlight the fruit.","roast":"2 of 5","type":"Mug","mode":"iced"}},{"id":"21","name":"México","milk":0,"ml":230,"level":7,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299416907806/mexico-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-master-origin-mexico","es":{"notes":"Especias y madera","aroma":"Tostado y especiado","tip":"Prueba el primer sorbo sin azúcar para apreciar las especias.","roast":"4 de 5","type":"Americano","mode":"solo"},"en":{"notes":"Spices and wood","aroma":"Roasted and spicy","tip":"Take the first sip without sugar to taste the spices.","roast":"4 of 5","type":"Mug","mode":"black"}},{"id":"22","name":"Intenso","milk":75,"ml":230,"level":9,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299413729310/intenso-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/intenso-cafe-vertuo","es":{"notes":"Caramelo y azúcar mascabado","aroma":"Dulce y tostado","tip":"Usa 5 hielos y leche entera para suavizar el tueste.","roast":"Por separado, arábica intenso","type":"Americano","mode":"fría"},"en":{"notes":"Caramel and brown sugar","aroma":"Sweet and roasted","tip":"Use 5 ice cubes and whole milk to mellow the roast.","roast":"Split roast, dark Arabica","type":"Mug","mode":"cold"}},{"id":"23","name":"Solelio","milk":0,"ml":230,"level":2,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299753697310/solelio-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-solelio","es":{"notes":"Frutos rojos y cítricos","aroma":"Frutal y fresco","tip":"Enfría antes de servir con 4 hielos para evitar diluirlo.","roast":"Por separado, en parte ligero","type":"Americano","mode":"hielo"},"en":{"notes":"Red berries and citrus","aroma":"Fruity and fresh","tip":"Chill before serving over 4 ice cubes to limit dilution.","roast":"Split roast, partly light","type":"Mug","mode":"iced"}},{"id":"24","name":"Inizio","milk":0,"ml":150,"level":4,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299124846622/inizio-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-inizio","es":{"notes":"Cereales tostados y flores","aroma":"Floral y delicado","tip":"Deja reposar un minuto para apreciar las notas florales.","roast":"2 de 5","type":"Gran Lungo","mode":"solo"},"en":{"notes":"Toasted cereal and flowers","aroma":"Floral and delicate","tip":"Rest for a minute to bring out the floral notes.","roast":"2 of 5","type":"Gran Lungo","mode":"black"}},{"id":"25","name":"Ethiopia","milk":0,"ml":150,"level":4,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17200623288350/ethiopia-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-ethiopia","es":{"notes":"Arándano maduro y flores","aroma":"Floral y almizclado","tip":"Deja que se entibie para distinguir el arándano.","roast":"2 de 5","type":"Gran Lungo","mode":"solo"},"en":{"notes":"Ripe blueberries and flowers","aroma":"Floral and musky","tip":"Let it cool slightly to taste the blueberry.","roast":"2 of 5","type":"Gran Lungo","mode":"black"}},{"id":"26","name":"Kahawa Ya Congo","milk":30,"ml":230,"level":6,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299760119838/kahawa-ya-congo-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-de-cafe-reviving-origins-congo-vertuo","es":{"notes":"Fruta y galleta","aroma":"Frutal y cereal","tip":"Agrega un chorrito para realzar la nota de galleta.","roast":"2 de 5","type":"Americano","mode":"tibia"},"en":{"notes":"Fruit and biscuit","aroma":"Fruity with cereal","tip":"Add a splash of milk to bring out the biscuit.","roast":"2 of 5","type":"Mug","mode":"warm"}},{"id":"27","name":"Fortado","milk":60,"ml":150,"level":8,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17201088299038/fortado-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-fortado","es":{"notes":"Cacao y roble","aroma":"Amaderado y tostado","tip":"Añade espuma de leche para equilibrar el roble.","roast":"Por separado, prolongado","type":"Gran Lungo","mode":"caliente"},"en":{"notes":"Cocoa and oak","aroma":"Woody and roasted","tip":"Add milk foam to balance the oak.","roast":"Long split roast","type":"Gran Lungo","mode":"hot"}},{"id":"28","name":"Costa Rica","milk":45,"ml":150,"level":7,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17200617521182/costa-rica-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/costa-rica-cafe-vertuo","es":{"notes":"Malta y cereal dulce","aroma":"Malteado y limpio","tip":"Prueba con leche de avena para acompañar la malta.","roast":"4 de 5","type":"Gran Lungo","mode":"tibia"},"en":{"notes":"Malt and sweet cereal","aroma":"Malty and clean","tip":"Try oat milk to complement the malt.","roast":"4 of 5","type":"Gran Lungo","mode":"warm"}},{"id":"29","name":"Melozio","milk":45,"ml":230,"level":6,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/44214260498462/melozio.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-melozio","es":{"notes":"Cereal tostado y galleta","aroma":"Suave, con miel","tip":"Mezcla suavemente para conservar la crema.","roast":"Por separado","type":"Americano","mode":"tibia"},"en":{"notes":"Toasted cereal and biscuit","aroma":"Mild with honey","tip":"Stir gently to preserve the crema.","roast":"Split roast","type":"Mug","mode":"warm"}},{"id":"30","name":"Stormio","milk":0,"ml":230,"level":8,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/33724654813214/stormio-plp.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-stormio","es":{"notes":"Especias, madera y cereal","aroma":"Especiado y profundo","tip":"Remueve la crema antes de probar las notas especiadas.","roast":"Oscuro y lento","type":"Americano","mode":"solo"},"en":{"notes":"Spices, wood and cereal","aroma":"Deep and spicy","tip":"Stir the crema before tasting the spices.","roast":"Dark and slow","type":"Mug","mode":"black"}},{"id":"31","name":"Odacio","milk":0,"ml":230,"level":7,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299416973342/odacio-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-odacio","es":{"notes":"Cereal tostado y fruta","aroma":"Frutal y vivo","tip":"Sirve con 5 hielos y una tira de piel de limón.","roast":"Por separado, Nicaragua prolongado","type":"Americano","mode":"hielo"},"en":{"notes":"Toasted cereal and fruit","aroma":"Fruity and bright","tip":"Serve with 5 ice cubes and a strip of lemon zest.","roast":"Split roast, longer for Nicaraguan beans","type":"Mug","mode":"iced"}},{"id":"32","name":"Arondio","milk":30,"ml":150,"level":6,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17190300778526/arondio-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-arondio","es":{"notes":"Cereal y caramelo","aroma":"Suave y ligeramente ácido","tip":"Añade un toque de leche para suavizar la acidez.","roast":"Por separado, Colombia ligero","type":"Gran Lungo","mode":"tibia"},"en":{"notes":"Cereal and caramel","aroma":"Mild and slightly acidic","tip":"Add a splash of milk to soften the acidity.","roast":"Split roast, light for Colombian beans","type":"Gran Lungo","mode":"warm"}},{"id":"38","name":"Double Espresso Dolce","milk":120,"ml":80,"level":5,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17200621944862/dolce-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/double-espresso-dolce-cafe","es":{"notes":"Caramelo, malta y fruta","aroma":"Dulce y malteado","tip":"Sirve con 4 hielos para un latte suave.","roast":"3 de 5","type":"Doble espresso","mode":"fría"},"en":{"notes":"Caramel, malt and fruit","aroma":"Sweet and malty","tip":"Serve with 4 ice cubes for a mild iced latte.","roast":"3 of 5","type":"Double espresso","mode":"cold"}},{"id":"39","name":"Double Espresso Scuro","milk":150,"ml":80,"level":11,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299753631774/scuro-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/double-espresso-scuro-cafe-vertuo","es":{"notes":"Cacao y tostado intenso","aroma":"Oscuro y ahumado","tip":"Prepara un latte con espuma fina y cacao.","roast":"Intenso, por separado","type":"Doble espresso","mode":"caliente"},"en":{"notes":"Cocoa and dark roast","aroma":"Dark and smoky","tip":"Make a latte with fine foam and cocoa.","roast":"Dark split roast","type":"Double espresso","mode":"hot"}},{"id":"40","name":"Altissio","milk":80,"ml":40,"level":9,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17190297239582/altissio-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-altissio","es":{"notes":"Cacao y cereal tostado","aroma":"Cremoso y tostado","tip":"Espuma bien la leche para un capuchino.","roast":"Corto e intenso","type":"Espresso","mode":"caliente"},"en":{"notes":"Cocoa and toasted cereal","aroma":"Creamy and roasted","tip":"Froth the milk thoroughly for a cappuccino.","roast":"Short and dark","type":"Espresso","mode":"hot"}},{"id":"41","name":"Voltesso","milk":20,"ml":40,"level":4,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299759890462/voltesso-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-voltesso","es":{"notes":"Galleta y vino","aroma":"Dulce y delicado","tip":"Añade solo un chorrito para preservar la nota de galleta.","roast":"Ligero y prolongado en lotes distintos","type":"Espresso","mode":"tibia"},"en":{"notes":"Biscuit and wine","aroma":"Sweet and delicate","tip":"Add just a splash to preserve the biscuit note.","roast":"Separate light and long roasts","type":"Espresso","mode":"warm"}},{"id":"42","name":"Ristretto Classico","milk":0,"ml":25,"level":9,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/27750724108318/C-1131-ResponsivePLPImage.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-ristretto-classico","es":{"notes":"Moras y tostado intenso","aroma":"Frutal y tostado","tip":"Sírvelo recién hecho en una taza pequeña precalentada.","roast":"4 de 5","type":"Ristretto","mode":"solo"},"en":{"notes":"Blackberries and dark roast","aroma":"Fruity and roasted","tip":"Serve immediately in a preheated small cup.","roast":"4 of 5","type":"Ristretto","mode":"black"}},{"id":"43","name":"Diavolitto","milk":90,"ml":40,"level":11,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17200619192350/diavolitto-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-diavolitto","es":{"notes":"Roble y especias","aroma":"Madera y cuero","tip":"Vierte sobre 3 hielos y leche para un latte intenso.","roast":"Intenso, por separado","type":"Espresso","mode":"fría"},"en":{"notes":"Oak and spices","aroma":"Wood and leather","tip":"Pour over 3 ice cubes and milk for a bold latte.","roast":"Dark split roast","type":"Espresso","mode":"cold"}},{"id":"44","name":"Il Caffè","milk":30,"ml":40,"level":11,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299760513054/il-caffe-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-il-caffe","es":{"notes":"Cereales muy tostados","aroma":"Intenso y complejo","tip":"Prueba un cortado con una capa fina de espuma.","roast":"5 de 5","type":"Espresso","mode":"caliente"},"en":{"notes":"Dark toasted cereal","aroma":"Bold and complex","tip":"Try a cortado with a thin layer of foam.","roast":"5 of 5","type":"Espresso","mode":"hot"}},{"id":"45","name":"Double Espresso Chiaro","milk":100,"ml":80,"level":8,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17200613589022/chiaro-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-double-espresso-chiaro","es":{"notes":"Cereal tostado y madera","aroma":"Terroso y amaderado","tip":"Usa leche con microespuma para un flat white.","roast":"Corto e intenso","type":"Doble espresso","mode":"caliente"},"en":{"notes":"Toasted cereal and wood","aroma":"Earthy and woody","tip":"Use milk with microfoam for a flat white.","roast":"Short and dark","type":"Double espresso","mode":"hot"}},{"id":"46","name":"Orafio","milk":30,"ml":40,"level":6,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299417628702/orafio-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-vertuo-orafio","es":{"notes":"Caramelo y regaliz","aroma":"Dulce y especiado","tip":"Añade leche sin azúcar para apreciar el caramelo.","roast":"3 de 5","type":"Espresso","mode":"tibia"},"en":{"notes":"Caramel and licorice","aroma":"Sweet and spicy","tip":"Use unsweetened milk to highlight the caramel.","roast":"3 of 5","type":"Espresso","mode":"warm"}},{"id":"47","name":"Ristretto Intenso","milk":15,"ml":25,"level":12,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/27750715260958.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-cafe-ristretto-intenso","es":{"notes":"Madera y especias picantes","aroma":"Amaderado y potente","tip":"Corona con una cucharada de leche espumada.","roast":"4 de 5","type":"Ristretto","mode":"caliente"},"en":{"notes":"Wood and hot spices","aroma":"Woody and bold","tip":"Top with a spoonful of frothed milk.","roast":"4 of 5","type":"Ristretto","mode":"hot"}},{"id":"48","name":"Alto Ambrato","milk":60,"ml":355,"level":4,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/26427418312734/C-1094-alto-ambrato-PLPimage320320.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/alto-ambrato-cafe","es":{"notes":"Pan tostado y miel","aroma":"Ligero y dulce","tip":"Prueba con leche de avena para acompañar las notas de pan.","roast":"2 de 5","type":"Alto","mode":"tibia"},"en":{"notes":"Toast and honey","aroma":"Light and sweet","tip":"Try oat milk to complement the toast notes.","roast":"2 of 5","type":"Alto","mode":"warm"}},{"id":"49","name":"Alto Onice","milk":90,"ml":355,"level":7,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/26427415986206/C-1095-alto-onice-PLPimage320320.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/capsula-de-cafe-alto-onice","es":{"notes":"Madera y especias","aroma":"Tostado y especiado","tip":"Usa 6 hielos y un vaso grande de al menos 650 ml.","roast":"3 de 5","type":"Alto","mode":"fría"},"en":{"notes":"Wood and spices","aroma":"Woody and spicy","tip":"Use 6 ice cubes and a glass that holds at least 650 ml.","roast":"3 of 5","type":"Alto","mode":"cold"}},{"id":"50","name":"Carafe Pour-Over Style","milk":0,"ml":535,"level":0,"image":"https://www.nespresso.com/ecom/medias/sys_master/public/17299762282526/carafe-pour-over-style-intense-2x.png","url":"https://www.nespresso.com/mx/es/order/capsules/vertuo/cafe-carafe-estilo-pour-over","es":{"notes":"Tostado intenso y humo","aroma":"Ahumado y profundo","tip":"Remueve la jarra antes de repartir el café en tazas.","roast":"3 de 5","type":"Jarra","mode":"solo"},"en":{"notes":"Dark roast and smoke","aroma":"Deep and smoky","tip":"Stir the carafe before pouring into cups.","roast":"3 of 5","type":"Carafe","mode":"black"}}];
+      const strings = {
+        en: {
+          edition: "NESPRESSO MEXICO  /  DECEMBER 2026",
+          label: "Language",
+          title: "Vertuo · Capsule guide",
+          intro:
+            "Search by name, flavor or aroma. Select a coffee name to open its official product page in Spanish.",
+          query: "Try cocoa, floral or decaf",
+          size: "All cup sizes",
+          print: "Print / PDF",
+          guide:
+            "These serving suggestions are based on each coffee’s flavor. Cup size refers to coffee alone. Milk amounts are measured before frothing.",
+          legend:
+            "A dash means Nespresso gives no intensity rating. Roast is shown on a 1–5 scale or described when no score is available. US fluid ounces are rounded to one decimal place.",
+          source: "Nespresso Mexico catalog",
+          credit:
+            "Includes individual capsules and seasonal editions. Excludes variety packs. Photos by Nespresso.",
+          headers: [
+            "Capsule",
+            "Name",
+            "Coffee type",
+            "Flavor notes",
+            "Aroma profile",
+            "Cup size",
+            "Intensity",
+            "Roast",
+            "Serving suggestion",
+          ],
+          modes: [
+            "All preparations",
+            "All iced drinks",
+            "Iced without milk",
+            "Cold milk",
+            "Warm milk",
+            "Hot milk",
+            "Hot black coffee",
+          ],
+          sort: ["Smallest cup first", "Highest intensity first", "Name A–Z"],
+          tags: ["Decaf", "Flavored", "For milk", "Half-caf"],
+          noMilk: "No milk",
+          of: "of",
+          empty: "No results. Try another search or filter.",
+        },
+        es: {
+          edition: "NESPRESSO MÉXICO  /  DICIEMBRE 2026",
+          label: "Idioma",
+          title: "Vertuo · Guía de cápsulas",
+          intro:
+            "Busca por nombre, sabor o aroma. Selecciona el nombre de un café para consultar su ficha oficial.",
+          query: "Ej. cacao, floral o descafeinado",
+          size: "Todas las tazas",
+          print: "Imprimir / PDF",
+          guide:
+            "Las recomendaciones se basan en el sabor de cada café. La taza indica el volumen de café solo. La leche se mide antes de espumar.",
+          legend:
+            "La raya indica que Nespresso no asigna intensidad. El tueste se muestra en una escala de 1 a 5 o se describe cuando falta la cifra. Las onzas líquidas estadounidenses se redondean a un decimal.",
+          source: "Catálogo de Nespresso México",
+          credit:
+            "Incluye cápsulas individuales y ediciones de temporada. Se excluyen los paquetes surtidos. Fotos de Nespresso.",
+          headers: [
+            "Cápsula",
+            "Nombre",
+            "Tipo de café",
+            "Notas de sabor",
+            "Perfil aromático",
+            "Taza",
+            "Intensidad",
+            "Tueste",
+            "Recomendación",
+          ],
+          modes: [
+            "Todas las preparaciones",
+            "Todas las bebidas frías",
+            "Frío sin leche",
+            "Leche fría",
+            "Leche tibia",
+            "Leche caliente",
+            "Caliente solo",
+          ],
+          sort: ["De menor a mayor taza", "Más intensos primero", "Nombre A–Z"],
+          tags: [
+            "Descafeinado",
+            "Saborizado",
+            "Para leche",
+            "Cafeína reducida",
+          ],
+          noMilk: "Sin leche",
+          of: "de",
+          empty: "Sin resultados. Cambia la búsqueda o los filtros.",
+        },
+      };
+      const $ = (s) => document.querySelector(s),
+        language = $("#language"),
+        size = $("#size"),
+        prep = $("#styleFilter"),
+        order = $("#order"),
+        query = $("#query");
+      const modes = ["", "allIced", "iced", "cold", "warm", "hot", "black"];
+      const clean = (s) =>
+        s
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+      const amount = (n) => (n / 29.57353).toFixed(1) + " oz / " + n + " ml";
+      function options(el, values, labels) {
+        const old = el.value;
+        el.replaceChildren(...values.map((v, i) => new Option(labels[i], v)));
+        el.value = values.includes(old) ? old : values[0];
+        el.setAttribute("aria-label", labels[0]);
+      }
+      function localize() {
+        const lang = language.value,
+          s = strings[lang];
+        document.documentElement.lang = lang;
+        document.title = $("h1").textContent = s.title;
+        for (const id of [
+          "edition",
+          "label",
+          "intro",
+          "guide",
+          "print",
+          "legend",
+        ])
+          $("#" + id).textContent = s[id];
+        $("footer a").textContent = s.source;
+        $("footer span").textContent = s.credit;
+        query.placeholder = s.query;
+        query.setAttribute("aria-label", s.query);
+        const cups = [...new Set(catalog.map((c) => c.ml))].sort(
+          (a, b) => a - b,
+        );
+        options(
+          size,
+          ["", ...cups.map(String)],
+          [
+            s.size,
+            ...cups.map(
+              (n) =>
+                catalog.find((c) => c.ml === n)[lang].type + " · " + n + " ml",
+            ),
+          ],
+        );
+        options(prep, modes, s.modes);
+        options(order, ["size", "level", "name"], s.sort);
+        $("thead tr").innerHTML = s.headers
+          .map((h) => '<th scope="col">' + h + "</th>")
+          .join("");
+        render();
+      }
+      function tag(c, s) {
+        const id = Number(c.id);
+        return c.name.includes("Decaffeinato")
+          ? s.tags[0]
+          : [1, 2, 6, 7, 8, 9].includes(id)
+            ? s.tags[1]
+            : [10, 11].includes(id)
+              ? s.tags[2]
+              : id === 13
+                ? s.tags[3]
+                : "";
+      }
+      function render() {
+        const lang = language.value,
+          s = strings[lang],
+          term = clean(query.value.trim());
+        const rows = catalog
+          .filter((c) => {
+            if (size.value && c.ml !== Number(size.value)) return false;
+            if (
+              prep.value &&
+              (prep.value === "allIced"
+                ? !["cold", "iced"].includes(c.en.mode)
+                : c.en.mode !== prep.value)
+            )
+              return false;
+            return clean(
+              [
+                c.name,
+                ...["en", "es"].flatMap((l) => [
+                  tag(c, strings[l]),
+                  ...Object.values(c[l]),
+                ]),
+              ].join(" "),
+            ).includes(term);
+          })
+          .sort(
+            (a, b) =>
+              (order.value === "size"
+                ? a.ml - b.ml
+                : order.value === "level"
+                  ? b.level - a.level
+                  : 0) || a.name.localeCompare(b.name, lang),
+          );
+        $("output").textContent =
+          rows.length + " " + s.of + " " + catalog.length;
+        $("tbody").innerHTML =
+          rows
+            .map((c) => {
+              const x = c[lang],
+                mode = s.modes[modes.indexOf(c.en.mode)];
+              return `<tr><td><img loading="lazy" src="${c.image}" alt="${c.name}"></td>
+ <td><a href="${c.url}" target="_blank" rel="noopener">${c.name}</a><small>${tag(c, s)}</small></td>
+ <td>${x.type}</td><td>${x.notes}</td><td>${x.aroma}</td><td>${amount(c.ml)}</td>
+ <td>${c.level || "—"}<div style="width:${6 * c.level}px"></div></td><td>${x.roast}</td>
+ <td><b>${mode}</b><br>${c.milk ? amount(c.milk) : s.noMilk}<br>${x.tip}</td></tr>`;
+            })
+            .join("") || `<tr><td colspan="9">${s.empty}</td></tr>`;
+      }
+      try {
+        language.value =
+          localStorage.getItem("barista.language") === "es" ? "es" : "en";
+      } catch {}
+      language.onchange = () => {
+        localize();
+        try {
+          localStorage.setItem("barista.language", language.value);
+        } catch {}
+      };
+      query.oninput = size.onchange = prep.onchange = order.onchange = render;
+      $("#print").onclick = () => window.print();
+      localize();
+    </script>
+  </body>
+</html>

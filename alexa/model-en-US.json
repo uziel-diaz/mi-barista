@@ -1,0 +1,526 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "my barista",
+      "intents": [
+        {
+          "name": "CoffeeIntent",
+          "slots": [
+            {
+              "name": "coffee",
+              "type": "COFFEES"
+            }
+          ],
+          "samples": [
+            "{coffee}",
+            "how do I make {coffee}",
+            "show me {coffee}",
+            "how much milk for {coffee}",
+            "give me the recipe for {coffee}"
+          ]
+        },
+        {
+          "name": "FilterIntent",
+          "slots": [
+            {
+              "name": "filter",
+              "type": "FILTERS"
+            }
+          ],
+          "samples": [
+            "{filter}",
+            "I want {filter} coffee",
+            "recommend something {filter}",
+            "show me {filter}",
+            "coffee {filter}",
+            "find {filter}"
+          ]
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "COFFEES",
+          "values": [
+            {
+              "id": "0",
+              "name": {
+                "value": "crystal spark double espresso",
+                "synonyms": [
+                  "crystal spark double shot"
+                ]
+              }
+            },
+            {
+              "id": "1",
+              "name": {
+                "value": "hazelnut brownie",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "2",
+              "name": {
+                "value": "blueberry cheesecake",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "3",
+              "name": {
+                "value": "starbucks single origin colombia",
+                "synonyms": [
+                  "starbucks colombia"
+                ]
+              }
+            },
+            {
+              "id": "4",
+              "name": {
+                "value": "starbucks caff verona",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "5",
+              "name": {
+                "value": "sweet vanilla decaffeinato",
+                "synonyms": [
+                  "sweet vanilla decaf"
+                ]
+              }
+            },
+            {
+              "id": "6",
+              "name": {
+                "value": "sweet vanilla",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "7",
+              "name": {
+                "value": "rich chocolate",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "8",
+              "name": {
+                "value": "roasted hazelnut",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "9",
+              "name": {
+                "value": "golden caramel",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "10",
+              "name": {
+                "value": "bianco forte",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "11",
+              "name": {
+                "value": "bianco doppio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "13",
+              "name": {
+                "value": "half caffeinato",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "14",
+              "name": {
+                "value": "melozio decaffeinato",
+                "synonyms": [
+                  "melozio decaf"
+                ]
+              }
+            },
+            {
+              "id": "15",
+              "name": {
+                "value": "fortado decaffeinato",
+                "synonyms": [
+                  "fortado decaf"
+                ]
+              }
+            },
+            {
+              "id": "16",
+              "name": {
+                "value": "altissio decaffeinato",
+                "synonyms": [
+                  "altissio decaf"
+                ]
+              }
+            },
+            {
+              "id": "17",
+              "name": {
+                "value": "double espresso chiaro decaffeinato",
+                "synonyms": [
+                  "chiaro decaf",
+                  "double shot chiaro decaf"
+                ]
+              }
+            },
+            {
+              "id": "19",
+              "name": {
+                "value": "master origin colombia",
+                "synonyms": [
+                  "colombia"
+                ]
+              }
+            },
+            {
+              "id": "20",
+              "name": {
+                "value": "el salvador",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "21",
+              "name": {
+                "value": "méxico",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "22",
+              "name": {
+                "value": "intenso",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "23",
+              "name": {
+                "value": "solelio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "24",
+              "name": {
+                "value": "inizio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "25",
+              "name": {
+                "value": "ethiopia",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "26",
+              "name": {
+                "value": "kahawa ya congo",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "27",
+              "name": {
+                "value": "fortado",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "28",
+              "name": {
+                "value": "costa rica",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "29",
+              "name": {
+                "value": "melozio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "30",
+              "name": {
+                "value": "stormio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "31",
+              "name": {
+                "value": "odacio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "32",
+              "name": {
+                "value": "arondio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "38",
+              "name": {
+                "value": "double espresso dolce",
+                "synonyms": [
+                  "double shot dolce",
+                  "dolce"
+                ]
+              }
+            },
+            {
+              "id": "39",
+              "name": {
+                "value": "double espresso scuro",
+                "synonyms": [
+                  "double shot scuro",
+                  "scuro"
+                ]
+              }
+            },
+            {
+              "id": "40",
+              "name": {
+                "value": "altissio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "41",
+              "name": {
+                "value": "voltesso",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "42",
+              "name": {
+                "value": "ristretto classico",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "43",
+              "name": {
+                "value": "diavolitto",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "44",
+              "name": {
+                "value": "il caff",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "45",
+              "name": {
+                "value": "double espresso chiaro",
+                "synonyms": [
+                  "chiaro",
+                  "double shot chiaro"
+                ]
+              }
+            },
+            {
+              "id": "46",
+              "name": {
+                "value": "orafio",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "47",
+              "name": {
+                "value": "ristretto intenso",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "48",
+              "name": {
+                "value": "alto ambrato",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "49",
+              "name": {
+                "value": "alto onice",
+                "synonyms": []
+              }
+            },
+            {
+              "id": "50",
+              "name": {
+                "value": "carafe pourover style",
+                "synonyms": []
+              }
+            }
+          ]
+        },
+        {
+          "name": "FILTERS",
+          "values": [
+            {
+              "name": {
+                "value": "iced"
+              }
+            },
+            {
+              "name": {
+                "value": "with ice"
+              }
+            },
+            {
+              "name": {
+                "value": "cold"
+              }
+            },
+            {
+              "name": {
+                "value": "with milk"
+              }
+            },
+            {
+              "name": {
+                "value": "with cold milk"
+              }
+            },
+            {
+              "name": {
+                "value": "with warm milk"
+              }
+            },
+            {
+              "name": {
+                "value": "with hot milk"
+              }
+            },
+            {
+              "name": {
+                "value": "hot"
+              }
+            },
+            {
+              "name": {
+                "value": "black"
+              }
+            },
+            {
+              "name": {
+                "value": "without milk"
+              }
+            },
+            {
+              "name": {
+                "value": "decaf"
+              }
+            },
+            {
+              "name": {
+                "value": "decaffeinated"
+              }
+            },
+            {
+              "name": {
+                "value": "strong"
+              }
+            },
+            {
+              "name": {
+                "value": "strong with milk"
+              }
+            },
+            {
+              "name": {
+                "value": "mild"
+              }
+            },
+            {
+              "name": {
+                "value": "chocolate"
+              }
+            },
+            {
+              "name": {
+                "value": "chocolate notes"
+              }
+            },
+            {
+              "name": {
+                "value": "caramel"
+              }
+            },
+            {
+              "name": {
+                "value": "vanilla"
+              }
+            },
+            {
+              "name": {
+                "value": "fruity"
+              }
+            },
+            {
+              "name": {
+                "value": "hazelnut"
+              }
+            },
+            {
+              "name": {
+                "value": "all"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
