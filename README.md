@@ -12,7 +12,7 @@ The page works as a standalone file. Photos need internet access and product lin
 
 The published guide is available at [mi-barista-vertuo.netlify.app](https://mi-barista-vertuo.netlify.app/).
 
-Netlify automatically injects the following script at the edge when serving the public site. This is the deployed markup observed on December 30, 2026, recorded here for reference:
+Netlify can automatically inject the following script at the edge when serving the public site. The deployed markup observed on December 30, 2026, is also explicitly included in the web template and generated HTML for this Netlify deployment:
 
 ```html
 <script
@@ -27,7 +27,7 @@ Netlify automatically injects the following script at the edge when serving the 
 
 The script dynamically creates an isolated iframe with the ID `nl-badge-frame`, which renders the "Powered by Netlify" badge and its expandable panel. The `/.netlify/scripts/hud` endpoint is provided by Netlify, not by this repository.
 
-Do not insert this script manually into `web/template.html` or the generated `index.html`: Netlify already injects it, so a manual copy could duplicate the badge or fail when the guide is hosted elsewhere. The badge is managed through Netlify's project configuration, subject to the hosting plan. See the [official Powered by Netlify badge documentation](https://docs.netlify.com/manage/projects/powered-by-netlify-badge/).
+The script is included manually in `web/template.html` and the generated `index.html` at the site owner's request. Automatic edge injection may still duplicate the badge, and the Netlify-specific endpoint may not be available when the guide is hosted elsewhere. The badge is managed through Netlify's project configuration, subject to the hosting plan. See the [official Powered by Netlify badge documentation](https://docs.netlify.com/manage/projects/powered-by-netlify-badge/).
 
 ## Alexa
 
