@@ -27,7 +27,7 @@ Netlify can automatically inject the following script at the edge when serving t
 
 The script dynamically creates an isolated iframe with the ID `nl-badge-frame`, which renders the "Powered by Netlify" badge and its expandable panel. The `/.netlify/scripts/hud` endpoint is provided by Netlify, not by this repository.
 
-For local previews opened as a file or served on localhost/loopback, the guide includes a lightweight text attribution link labeled "This site is powered by Netlify". It is styled to match Mi Barista, does not recreate the official Netlify widget, and works without the Netlify script. It is hidden on hosted domains, in print/PDF, and if the official Netlify badge frame is present locally.
+The guide includes a permanent text attribution link labeled "This site is powered by Netlify" at the lower left. It is visible both locally and on hosted domains without JavaScript, independently of the official Netlify badge at the lower right. On narrow screens, the attribution is raised slightly to leave room for the official badge; in print/PDF, it appears in the document flow at the end. It is styled to match Mi Barista and is not the official Netlify widget.
 
 The script is included manually in `web/template.html` and the generated `index.html` at the site owner's request. Automatic edge injection may still duplicate the badge, and the Netlify-specific endpoint may not be available when the guide is hosted elsewhere. The badge is managed through Netlify's project configuration, subject to the hosting plan. See the [official Powered by Netlify badge documentation](https://docs.netlify.com/manage/projects/powered-by-netlify-badge/).
 

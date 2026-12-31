@@ -185,9 +185,9 @@
         z-index: 1;
       }
     }
-    #local-netlify-badge {
+    #netlify-attribution {
       position: fixed;
-      right: max(16px, env(safe-area-inset-right));
+      left: max(16px, env(safe-area-inset-left));
       bottom: max(16px, env(safe-area-inset-bottom));
       z-index: 20;
       display: inline-flex;
@@ -203,19 +203,25 @@
       font: 600 13px/1.4 system-ui, sans-serif;
       text-decoration: none;
     }
-    #local-netlify-badge[hidden] {
-      display: none;
-    }
-    #local-netlify-badge:focus-visible {
+    #netlify-attribution:focus-visible {
       outline: 2px solid #0e8e87;
       outline-offset: 3px;
     }
-    #local-netlify-badge:hover {
+    #netlify-attribution:hover {
       text-decoration: underline;
     }
+    /* Leave room for Netlify's separate lower-right badge on narrow screens. */
+    @media screen and (max-width: 600px) {
+      #netlify-attribution {
+        bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+        max-width: calc(100vw - 32px);
+      }
+    }
     @media print {
-      #local-netlify-badge {
-        display: none;
+      #netlify-attribution {
+        position: static;
+        margin-top: 12px;
+        box-shadow: none;
       }
     }
   </style>
@@ -477,34 +483,12 @@
       localize();
     </script>
     <a
-      id="local-netlify-badge"
+      id="netlify-attribution"
       href="https://www.netlify.com/"
       target="_blank"
       rel="noopener noreferrer"
-      title="Netlify attribution · Local preview"
-      hidden
+      title="Netlify attribution"
     >This site is powered by Netlify</a>
-    <script>
-      (() => {
-        const hostname = location.hostname.toLowerCase();
-        const isLocal = location.protocol === "file:" ||
-          hostname === "localhost" || hostname.endsWith(".localhost") ||
-          hostname === "127.0.0.1" || hostname === "[::1]" ||
-          hostname === "::1";
-        if (!isLocal) return;
-
-        const badge = document.getElementById("local-netlify-badge");
-        const updateBadge = () => {
-          badge.hidden = Boolean(document.getElementById("nl-badge-frame"));
-        };
-        updateBadge();
-        // Netlify Dev may also render its official badge asynchronously.
-        new MutationObserver(updateBadge).observe(document.body, {
-          childList: true,
-          subtree: true,
-        });
-      })();
-    </script>
     <script
       async
       src="/.netlify/scripts/hud?variant=public"
