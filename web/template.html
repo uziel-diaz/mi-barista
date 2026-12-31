@@ -185,6 +185,39 @@
         z-index: 1;
       }
     }
+    #local-netlify-badge {
+      position: fixed;
+      right: max(16px, env(safe-area-inset-right));
+      bottom: max(16px, env(safe-area-inset-bottom));
+      z-index: 20;
+      display: inline-flex;
+      align-items: center;
+      box-sizing: border-box;
+      padding: 10px 14px;
+      border: 1px solid #cebfae;
+      border-left: 4px solid #0e8e87;
+      border-radius: 8px;
+      background: #fffdf8;
+      color: #253e36;
+      box-shadow: 0 4px 16px rgb(37 62 54 / 15%);
+      font: 600 13px/1.4 system-ui, sans-serif;
+      text-decoration: none;
+    }
+    #local-netlify-badge[hidden] {
+      display: none;
+    }
+    #local-netlify-badge:focus-visible {
+      outline: 2px solid #0e8e87;
+      outline-offset: 3px;
+    }
+    #local-netlify-badge:hover {
+      text-decoration: underline;
+    }
+    @media print {
+      #local-netlify-badge {
+        display: none;
+      }
+    }
   </style>
   <body>
     <header>
@@ -442,6 +475,35 @@
       query.oninput = size.onchange = prep.onchange = order.onchange = render;
       $("#print").onclick = () => window.print();
       localize();
+    </script>
+    <a
+      id="local-netlify-badge"
+      href="https://www.netlify.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+      title="Netlify attribution · Local preview"
+      hidden
+    >Powered by Netlify</a>
+    <script>
+      (() => {
+        const hostname = location.hostname.toLowerCase();
+        const isLocal = location.protocol === "file:" ||
+          hostname === "localhost" || hostname.endsWith(".localhost") ||
+          hostname === "127.0.0.1" || hostname === "[::1]" ||
+          hostname === "::1";
+        if (!isLocal) return;
+
+        const badge = document.getElementById("local-netlify-badge");
+        const updateBadge = () => {
+          badge.hidden = Boolean(document.getElementById("nl-badge-frame"));
+        };
+        updateBadge();
+        // Netlify Dev may also render its official badge asynchronously.
+        new MutationObserver(updateBadge).observe(document.body, {
+          childList: true,
+          subtree: true,
+        });
+      })();
     </script>
     <script
       async
